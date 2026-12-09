@@ -1,0 +1,5 @@
+monkey,date,cell,role,outcome,n_trials,cap,half_target,n_units,n_valid_units,r_min,n_R_excluded,I_real,I_shuffle,I_redundancy,n_rep_used,n_combos_target,half_used,skipped
+Offenbach,20230123,actor_R,actor,R,55,37,18,10,10,3.5,459,-0.20303481298247272,0.16963439308110995,0.37266920606358267,1.0,1.0,18.0,
+Offenbach,20230123,actor_NR,actor,NR,160,37,18,10,10,3.5,459,-0.3546032563682242,-0.27274913593425937,0.08185412043396484,1.0,1.0,18.0,
+Offenbach,20230123,observer_R,observer,R,37,37,18,10,10,3.5,459,,,,,,,too few valid combinations
+Offenbach,20230123,observer_NR,observer,NR,140,37,18,10,10,3.5,459,3.281254304128121,1.8872666266976585,-1.3939876774304625,1.0,1.0,18.0,
