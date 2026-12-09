@@ -1,5 +1,0 @@
-monkey,date,cell,role,outcome,n_trials,cap,half_target,n_units,n_valid_units,r_min,n_R_excluded,skipped
-Lalo,20230120,actor_R,actor,R,25,25,12,10,14,3.5,280,too few trials
-Lalo,20230120,actor_NR,actor,NR,77,25,12,10,14,3.5,280,too few trials
-Lalo,20230120,observer_R,observer,R,30,25,12,10,14,3.5,280,too few trials
-Lalo,20230120,observer_NR,observer,NR,74,25,12,10,14,3.5,280,too few trials

@@ -38,7 +38,7 @@ code/submit/
 │  ├─ navfdbk.py          # Navigation-start vs post-feedback state difference (05)
 │  └─ rnn_fisher.py       # Same Fisher pipeline on RNN hidden units (06a–06c)
 ├─ notebooks/             # Run in numerical order (see table below)
-└─ results/               # One subfolder per notebook, with csv and png outputs
+└─ results/               # Created when the notebooks run (one subfolder per notebook, csv and png); not tracked in git
 ```
 
 ## Notebooks
